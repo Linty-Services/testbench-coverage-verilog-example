@@ -6,6 +6,7 @@ module counter_tb;
 
   reg              clk = 1'b0;
   reg              rst_n = 1'b0;
+  reg              en = 1'b1;
   wire [WIDTH-1:0] count;
   reg              stop = 1'b0;
 
@@ -25,6 +26,7 @@ module counter_tb;
   ) dut (
     .clk   (clk),
     .rst_n (rst_n),
+    .en    (en),
     .count (count)
   );
 

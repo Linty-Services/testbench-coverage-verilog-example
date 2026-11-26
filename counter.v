@@ -5,6 +5,7 @@ module counter #(
 ) (
   input  wire             clk,
   input  wire             rst_n,
+  input  wire             en,
   output wire [WIDTH-1:0] count
 );
 
@@ -14,7 +15,9 @@ module counter #(
     if (!rst_n) begin
       cnt <= {WIDTH{1'b0}};
     end else begin
-      cnt <= cnt + 1'b1;
+      if (en) begin
+        cnt <= cnt + 1'b1;
+      end
     end
   end
 
