@@ -1,0 +1,2 @@
+verific -sv ./adder.v
+verific -sv ./counter.v
